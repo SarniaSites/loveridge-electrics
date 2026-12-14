@@ -1,0 +1,13 @@
+{
+  "name": "loveridge-electrics",
+  "private": true,
+  "scripts": {
+    "build": "tailwindcss -i ./src/input.css -o ./assets/css/styles.css --minify",
+    "watch": "tailwindcss -i ./src/input.css -o ./assets/css/styles.css --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.17",
+    "@fontsource/tomorrow": "^5.1.0",
+    "@fontsource-variable/libre-franklin": "^5.1.0"
+  }
+}
